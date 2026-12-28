@@ -4,7 +4,9 @@
 
 **PIP-CO Idle Frameworks** gives the Pip-Boy a screensaver. After **2 minutes without any input** it starts the screensaver you picked, and it stops the moment a wheel or the torch button is used. Open the app from INV > APPS, pick a screensaver, watch it in a live **Preview**, switch it on, and switch everything off again with **Disable Screensaver**.
 
-It is the Mk V version of the PIP-CO Idle Frameworks holotape for the Pip-Boy 3000a, with the same menu and the same screensavers, drawn full screen.
+It is the Mk V version of the PIP-CO Idle Frameworks holotape for the Pip-Boy 3000a, with the same menu and the same screensavers, drawn full screen. 
+
+**MAKE SURE TO SET "DISPLAY TIMEOUT" TO "NEVER"
 
 ## Screensavers
 
