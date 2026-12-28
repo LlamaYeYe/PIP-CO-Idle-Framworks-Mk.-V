@@ -6,7 +6,7 @@
 
 It is the Mk V version of the PIP-CO Idle Frameworks holotape for the Pip-Boy 3000a, with the same menu and the same screensavers, drawn full screen. 
 
-**MAKE SURE TO SET "DISPLAY TIMEOUT" TO "NEVER"**
+**MAKE SURE TO SET "DISPLAY TIMEOUT" TO "NEVER"** -> through **DATA** -> **MAINTENANCE**.
 
 ## Screensavers
 
